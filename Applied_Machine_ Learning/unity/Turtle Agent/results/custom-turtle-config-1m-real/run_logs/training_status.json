@@ -1,0 +1,47 @@
+{
+    "Turtle": {
+        "checkpoints": [
+            {
+                "steps": 499981,
+                "file_path": "results\\custom-turtle-config-1m-real\\Turtle\\Turtle-499981.onnx",
+                "reward": 0.41079353156589693,
+                "creation_time": 1780696207.02679,
+                "auxillary_file_paths": [
+                    "results\\custom-turtle-config-1m-real\\Turtle\\Turtle-499981.pt"
+                ]
+            },
+            {
+                "steps": 999960,
+                "file_path": "results\\custom-turtle-config-1m-real\\Turtle\\Turtle-999960.onnx",
+                "reward": 0.8765178517039333,
+                "creation_time": 1780697069.1758132,
+                "auxillary_file_paths": [
+                    "results\\custom-turtle-config-1m-real\\Turtle\\Turtle-999960.pt"
+                ]
+            },
+            {
+                "steps": 1000024,
+                "file_path": "results\\custom-turtle-config-1m-real\\Turtle\\Turtle-1000024.onnx",
+                "reward": 0.8765178517039333,
+                "creation_time": 1780697069.2464259,
+                "auxillary_file_paths": [
+                    "results\\custom-turtle-config-1m-real\\Turtle\\Turtle-1000024.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000024,
+            "file_path": "results\\custom-turtle-config-1m-real\\Turtle.onnx",
+            "reward": 0.8765178517039333,
+            "creation_time": 1780697069.2464259,
+            "auxillary_file_paths": [
+                "results\\custom-turtle-config-1m-real\\Turtle\\Turtle-1000024.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.1+cpu"
+    }
+}

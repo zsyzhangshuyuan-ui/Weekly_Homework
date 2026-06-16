@@ -1,0 +1,38 @@
+{
+    "Turtle": {
+        "checkpoints": [
+            {
+                "steps": 499965,
+                "file_path": "results\\manyturtles\\Turtle\\Turtle-499965.onnx",
+                "reward": -0.5157333916674057,
+                "creation_time": 1780686876.0576599,
+                "auxillary_file_paths": [
+                    "results\\manyturtles\\Turtle\\Turtle-499965.pt"
+                ]
+            },
+            {
+                "steps": 500029,
+                "file_path": "results\\manyturtles\\Turtle\\Turtle-500029.onnx",
+                "reward": -0.5157333916674057,
+                "creation_time": 1780686876.1237242,
+                "auxillary_file_paths": [
+                    "results\\manyturtles\\Turtle\\Turtle-500029.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500029,
+            "file_path": "results\\manyturtles\\Turtle.onnx",
+            "reward": -0.5157333916674057,
+            "creation_time": 1780686876.1237242,
+            "auxillary_file_paths": [
+                "results\\manyturtles\\Turtle\\Turtle-500029.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.1+cpu"
+    }
+}
